@@ -182,7 +182,7 @@
         <text y="0" fill="#46e0b6" font-weight="700">$ whoami --protocol</text>
         <text y="18" fill="#fef4f8">OPERATOR : 日天 (@wangshen233)</text>
         <text y="34" fill="#dbc1cd">ARSENAL  : Python · Rust · Go</text>
-        <text y="50" fill="#ffd166">METRICS  : ★ 286 Stars · ⑂ 308 Forks</text>
+        <text y="50" fill="#ffd166">METRICS  : ★ 286 Stars · ⑂ 309 Forks</text>
         <text y="66" fill="#cb80ff">BROWSER  : 0 instances (Pure Socket)</text>
 
         <line x1="0" y1="80" x2="254" y2="80" stroke="#523046" stroke-width="1" stroke-dasharray="3 3"/>
