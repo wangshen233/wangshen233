@@ -39,7 +39,7 @@
 
     <text x="64" y="34" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.5" font-weight="600" fill="#16a581">Python · Pure Protocol</text>
     <text x="206" y="34" data-stars="69" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.8" font-weight="700" fill="#d98218">★ 69</text>
-    <text x="256" y="34" data-forks="62" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.5" fill="#987a88">· 62 forks</text>
+    <text x="256" y="34" data-forks="63" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.5" fill="#987a88">· 63 forks</text>
 
     <g transform="translate(372 40)">
           <g><ellipse rx="14" ry="6" fill="none" stroke="#16a581" stroke-width="1.8"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/></g>
