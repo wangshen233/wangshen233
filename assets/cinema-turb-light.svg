@@ -39,7 +39,7 @@
 
     <text x="64" y="34" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.5" font-weight="600" fill="#d98218">Python · Automation</text>
     <text x="206" y="34" data-stars="96" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.8" font-weight="700" fill="#16a581">★ 96</text>
-    <text x="256" y="34" data-forks="83" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.5" fill="#987a88">· 83 forks</text>
+    <text x="256" y="34" data-forks="84" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.5" fill="#987a88">· 84 forks</text>
 
     <g transform="translate(362 36)">
           <g><circle r="9" fill="none" stroke="#d98218" stroke-width="2.4"/><circle r="12.5" fill="none" stroke="#d98218" stroke-width="3.2" stroke-dasharray="3.2 4"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/></g>
