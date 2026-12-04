@@ -35,7 +35,7 @@ def clean_message(title: str, body: str) -> str:
     # Prefer first non-empty, non-comment line of body; otherwise strip prefix from title
     for line in (body or "").splitlines():
         line = line.strip()
-        if line and not line.startswith(("<!--", ">", "#")):
+        if line and not line.startswith(("<!--", ">", "#", "写下一句")):
             text = line
             break
     else:
