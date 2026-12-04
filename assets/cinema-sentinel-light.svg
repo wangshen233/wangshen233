@@ -38,7 +38,7 @@
     <text x="27" y="34" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10" font-weight="800" fill="#ffffff">02号車</text>
 
     <text x="64" y="34" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.5" font-weight="600" fill="#9b51e0">Rust · Native VM</text>
-    <text x="206" y="34" data-stars="17" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.8" font-weight="700" fill="#d98218">★ 17</text>
+    <text x="206" y="34" data-stars="20" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.8" font-weight="700" fill="#d98218">★ 20</text>
     <text x="256" y="34" data-forks="20" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="10.5" fill="#987a88">· 20 forks</text>
 
     <g transform="translate(372 40)">
