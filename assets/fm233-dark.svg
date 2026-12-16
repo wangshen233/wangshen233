@@ -94,7 +94,7 @@
             </g><g transform="translate(220 122)">
               <rect width="50" height="50" rx="10" fill="#2b1925" stroke="#46e0b6" stroke-opacity=".35" stroke-width="1"/>
               <text x="25" y="17" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="8" fill="#9e818f" letter-spacing=".8">FORKS</text>
-              <text x="25" y="39" data-forks="313" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="14.5" font-weight="700" fill="#46e0b6">313</text>
+              <text x="25" y="39" data-forks="315" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="14.5" font-weight="700" fill="#46e0b6">315</text>
             </g><g transform="translate(276 122)">
               <rect width="50" height="50" rx="10" fill="#2b1925" stroke="#cb80ff" stroke-opacity=".35" stroke-width="1"/>
               <text x="25" y="17" text-anchor="middle" font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace" font-size="8" fill="#9e818f" letter-spacing=".8">PEERS</text>
